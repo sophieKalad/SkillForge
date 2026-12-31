@@ -1,6 +1,6 @@
 # SkillForge · A desktop learning platform
 
-*Academic project · Java, Swing, JSON*
+*Java · Swing · JSON · Team project*
 
 SkillForge connects course publishing, lesson progress, quizzes, and certificates in one desktop application.
 
@@ -26,4 +26,4 @@ Swing handles the interface. Java service classes implement the course rules, an
 
 ## Local setup
 
-Use JDK 21 and add the org.json library to the classpath. Copy data/empty.json to both users.json and courses.json in the working directory. Run FrontEnd.LoginSignup with src as the source root. Use dummy accounts only. The coursework password storage is unsuitable for production.
+Use JDK 21 and add the org.json library to the classpath. Copy data/empty.json to both users.json and courses.json in the working directory. Run FrontEnd.LoginSignup with src as the source root. Use dummy accounts only. The current password storage is unsuitable for production.
