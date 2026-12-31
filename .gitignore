@@ -1,0 +1,5 @@
+users.json
+courses.json
+out/
+*.class
+lib/
